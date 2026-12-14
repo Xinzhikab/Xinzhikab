@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540">
+<rect width="1120" height="540" rx="12" fill="#0d1117"/>
+<style>text{font-family:"JetBrains Mono",Consolas,monospace;white-space:pre}</style>
+<text xml:space="preserve" x="20" y="42.0" font-size="11" fill="#e3b341">                      .%@x</text>
+<text xml:space="preserve" x="20" y="59.5" font-size="11" fill="#e3b341">                   ;##@@@@@x+</text>
+<text xml:space="preserve" x="20" y="77.0" font-size="11" fill="#e3b341">                   @@@@@@@@@@+</text>
+<text xml:space="preserve" x="20" y="94.5" font-size="11" fill="#e3b341">                ·:;@@@@@@@@@@%;:.</text>
+<text xml:space="preserve" x="20" y="112.0" font-size="11" fill="#e3b341">            .;*#@@@@@@@@@@@@@@@@#%+··:    ·    .</text>
+<text xml:space="preserve" x="20" y="129.5" font-size="11" fill="#e3b341">         .;x#@@@@@@@@@@@@@@@@@@@@@@@@@*  .@+  *@</text>
+<text xml:space="preserve" x="20" y="147.0" font-size="11" fill="#e3b341">       .+#@@@@@@@@#######@@@@@@@@@@@@@@*·:@*  %@</text>
+<text xml:space="preserve" x="20" y="164.5" font-size="11" fill="#e3b341">     .;%@@@@@@###%%%xxx%%%##@@@@@@@@@@@@%#@+  #@</text>
+<text xml:space="preserve" x="20" y="182.0" font-size="11" fill="#e3b341">    ·%@@@@@##%%%xx******x**x%#@@@@@@@@@@@@@*  #@</text>
+<text xml:space="preserve" x="20" y="199.5" font-size="11" fill="#e3b341">   :#@@@@@@@@@x***++++++****xx####@@@@@@@@@@+.#@</text>
+<text xml:space="preserve" x="20" y="217.0" font-size="11" fill="#e3b341">  ·#@@@@@@@@@@@**++;:;;;;++**@@@@@@@@@@@@@@@@+@@</text>
+<text xml:space="preserve" x="20" y="234.5" font-size="11" fill="#e3b341"> .%@@@@@#x#@@@#++++***+;;+++%@@@@@@@@@@@@@@@@#@@</text>
+<text xml:space="preserve" x="20" y="252.0" font-size="11" fill="#e3b341"> +@@@@@@#%xxxx+*#@@@@@@@@*+++#@@#%#@@@@@@@@@@@%;</text>
+<text xml:space="preserve" x="20" y="269.5" font-size="11" fill="#e3b341">.%@@@@@@#%%xx*x@@@@@@@@@@@@***xx%#@@@@@@@@@@@@@;</text>
+<text xml:space="preserve" x="20" y="287.0" font-size="11" fill="#e3b341">:@@@@@@@@##%xx@@@@@@@@@@@@@@*xx%%#@@@@@@@@@@@@@*</text>
+<text xml:space="preserve" x="20" y="304.5" font-size="11" fill="#e3b341">;@@@@@@@@@#%%@@@@@@@@@@@@@@@xxx%%#@@@@@@@@@@@@@*</text>
+<text xml:space="preserve" x="20" y="322.0" font-size="11" fill="#e3b341">+@@@@@@@@@##%@@@@@@@@@@@@@@@#%%%##@@@@@@@@@@@@@*</text>
+<text xml:space="preserve" x="20" y="339.5" font-size="11" fill="#e3b341">:@@@@@@@@@@###@@@@@@@@@@@@@@#####@@@@@@@@@@@@@@*</text>
+<text xml:space="preserve" x="20" y="357.0" font-size="11" fill="#e3b341">.@@@@@@@@@@@@##@@@@@@@@@@@@##@@@@@@@@@@@@@@@@@@;</text>
+<text xml:space="preserve" x="20" y="374.5" font-size="11" fill="#e3b341"> +@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%.</text>
+<text xml:space="preserve" x="20" y="392.0" font-size="11" fill="#e3b341"> .@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@;</text>
+<text xml:space="preserve" x="20" y="409.5" font-size="11" fill="#e3b341">  ;@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*</text>
+<text xml:space="preserve" x="20" y="427.0" font-size="11" fill="#e3b341">   ;@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@x</text>
+<text xml:space="preserve" x="20" y="444.5" font-size="11" fill="#e3b341">    :@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*</text>
+<text xml:space="preserve" x="20" y="462.0" font-size="11" fill="#e3b341">     .*@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@:</text>
+<text xml:space="preserve" x="20" y="479.5" font-size="11" fill="#e3b341">       .*@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+</text>
+<text xml:space="preserve" x="20" y="497.0" font-size="11" fill="#e3b341">          ·x@@@@@@@@@@@@@@@@@@@@@@@@@*·</text>
+<text xml:space="preserve" x="20" y="514.5" font-size="11" fill="#e3b341">             .;x#@@@@@@@@@@@@@@@#*:.</text>
+<text x="500" y="56" font-size="16" font-weight="bold" fill="#f0883e">xinzhikab@github</text><line x1="500" y1="64" x2="1096" y2="64" stroke="#30363d"/>
+<text x="500" y="85" font-size="15" fill="#f0883e">OS:</text>
+<text x="790" y="85" font-size="15" fill="#c9d1d9">Windows, Android</text>
+<line x1="535.09" y1="81" x2="780" y2="81" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+<text x="500" y="114" font-size="15" fill="#f0883e">Host:</text>
+<text x="790" y="114" font-size="15" fill="#c9d1d9">Home NAS, self-hosted everything</text>
+<line x1="553.15" y1="110" x2="780" y2="110" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+<text x="500" y="143" font-size="15" fill="#f0883e">Kernel:</text>
+<text x="790" y="143" font-size="15" fill="#c9d1d9">Indie Developer</text>
+<line x1="571.21" y1="139" x2="780" y2="139" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+<text x="500" y="172" font-size="15" fill="#f0883e">IDE:</text>
+<text x="790" y="172" font-size="15" fill="#c9d1d9">VSCode, Antigravity, Codex</text>
+<line x1="544.12" y1="168" x2="780" y2="168" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+<text x="500" y="230" font-size="15" fill="#f0883e">Languages.Programming:</text>
+<text x="790" y="230" font-size="15" fill="#c9d1d9">Dart, Kotlin, TypeScript</text>
+<line x1="706.66" y1="226" x2="780" y2="226" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+<text x="500" y="259" font-size="15" fill="#f0883e">Languages.Computer:</text>
+<text x="790" y="259" font-size="15" fill="#c9d1d9">HTML, CSS, YAML, Markdown</text>
+<line x1="679.5699999999999" y1="255" x2="780" y2="255" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+<text x="500" y="317" font-size="15" fill="#f0883e">Focus.App:</text>
+<text x="790" y="317" font-size="15" fill="#c9d1d9">Flutter clients, utility apps</text>
+<line x1="598.3" y1="313" x2="780" y2="313" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+<text x="500" y="346" font-size="15" fill="#f0883e">Focus.Design:</text>
+<text x="790" y="346" font-size="15" fill="#c9d1d9">Design systems, liquid glass</text>
+<line x1="625.39" y1="342" x2="780" y2="342" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+<text x="500" y="375" font-size="15" fill="#f0883e">Focus.AI:</text>
+<text x="790" y="375" font-size="15" fill="#c9d1d9">Agents, MCP, AI workflows</text>
+<line x1="589.27" y1="371" x2="780" y2="371" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+<text x="500" y="404" font-size="15" fill="#f0883e">Hobbies:</text>
+<text x="790" y="404" font-size="15" fill="#c9d1d9">Digging open source, free tiers</text>
+<line x1="580.24" y1="400" x2="780" y2="400" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+<text x="500" y="462" font-size="15" fill="#f0883e">Projects:</text>
+<text x="790" y="462" font-size="15" fill="#c9d1d9">QingShu / XingChen / CangXing</text>
+<line x1="589.27" y1="458" x2="780" y2="458" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+<text x="500" y="491" font-size="15" fill="#f0883e">Motto:</text>
+<text x="790" y="491" font-size="15" fill="#c9d1d9">Ideas are mine, execution by AI</text>
+<line x1="562.18" y1="487" x2="780" y2="487" stroke="#484f58" stroke-width="2" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+</svg>
